@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.6",
-  "latestVersionCode": 20251226,
-  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v1.6",
+  "latestVersion": "2026.12.27",
+  "latestVersionCode": 20261230,
+  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2026.12.27",
   "releaseNotes": [
-    "1. 新增随机 Bing 壁纸功能",
-    "2. 添加一些图标"
+    "新增 33 个图标，包含每日经济新闻、半导小芯、浙里办和春秋 Native Check。",
+    "修复部分设备启动闪退。"
   ],
   "disableRequest": {
     "below": 0,
