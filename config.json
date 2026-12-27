@@ -1,8 +1,13 @@
 {
-  "version": {
-    "versionCode": 20251226,
-    "versionName": "1.6",
-    "changelog": "1. 新增随机 Bing 壁纸功能\n2. 添加一些图标",
-    "link": "https://github.com/TheWinds071/PureIconPack/releases/tag/v1.6"
+  "latestVersion": "1.6",
+  "latestVersionCode": 20251226,
+  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v1.6",
+  "releaseNotes": [
+    "1. 新增随机 Bing 壁纸功能",
+    "2. 添加一些图标"
+  ],
+  "disableRequest": {
+    "below": 0,
+    "on": ""
   }
 }
