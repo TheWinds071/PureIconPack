@@ -1,10 +1,11 @@
 {
-  "latestVersion": "2026.12.27",
-  "latestVersionCode": 20261230,
-  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2026.12.27",
+  "latestVersion": "2026.12.31",
+  "latestVersionCode": 20261231,
+  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2026.12.31",
   "releaseNotes": [
-    "新增 33 个图标，包含每日经济新闻、半导小芯、浙里办和春秋 Native Check。",
-    "修复部分设备启动闪退。"
+    "更新浙里办（铁路 12306 蓝底）、蚂蚁阿福（白底紫标）和 Pure 轻风（青绿底风线）图标。",
+    "新增 74 枚图标，包括 ChatGPT、Obsidian、Thunderbird、两款 Monica、FlClashX、雷神加速器、夸克网盘及上汽大众记录仪。",
+    "适配录音机与 Epic Games Store 的新启动入口，复用现有图标。"
   ],
   "disableRequest": {
     "below": 0,
