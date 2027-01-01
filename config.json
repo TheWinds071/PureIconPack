@@ -1,11 +1,11 @@
 {
-  "latestVersion": "2026.12.31",
-  "latestVersionCode": 20261231,
-  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2026.12.31",
+  "latestVersion": "2027.01.01",
+  "latestVersionCode": 20270101,
+  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2027.01.01",
   "releaseNotes": [
-    "更新浙里办（铁路 12306 蓝底）、蚂蚁阿福（白底紫标）和 Pure 轻风（青绿底风线）图标。",
-    "新增 74 枚图标，包括 ChatGPT、Obsidian、Thunderbird、两款 Monica、FlClashX、雷神加速器、夸克网盘及上汽大众记录仪。",
-    "适配录音机与 Epic Games Store 的新启动入口，复用现有图标。"
+    "新增 21 枚图标，包括随申办、网络百宝箱、字体粗细调节、Claude、Morphe 系列、Nagram X、FCM 查看器和 Zoom Earth。",
+    "适配锤子便签、路路通、ABP、铁路 12306、Google Earth 的 5 个新启动入口。",
+    "修复 MT 管理器的 3 个启动入口图标映射，移除 1 条重复映射。"
   ],
   "disableRequest": {
     "below": 0,
