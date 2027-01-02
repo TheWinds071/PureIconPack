@@ -1,11 +1,10 @@
 {
-  "latestVersion": "2027.01.01",
-  "latestVersionCode": 20270101,
-  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2027.01.01",
+  "latestVersion": "2027.01.02",
+  "latestVersionCode": 20270102,
+  "url": "https://github.com/TheWinds071/PureIconPack/releases/tag/v2027.01.02",
   "releaseNotes": [
-    "新增 21 枚图标，包括随申办、网络百宝箱、字体粗细调节、Claude、Morphe 系列、Nagram X、FCM 查看器和 Zoom Earth。",
-    "适配锤子便签、路路通、ABP、铁路 12306、Google Earth 的 5 个新启动入口。",
-    "修复 MT 管理器的 3 个启动入口图标映射，移除 1 条重复映射。"
+    "新增 74 枚图标，包括保卫萝卜2、补全计划one、捕鱼达人2、电子税务局、纪念碑谷3、林夕软件库、暖阳奶油、水果忍者、植物大战僵尸、i 深圳、Realme UI 7.0、vivo 社区等。",
+    "适配 9 个新启动入口，复用图标包内已有图标。"
   ],
   "disableRequest": {
     "below": 0,
